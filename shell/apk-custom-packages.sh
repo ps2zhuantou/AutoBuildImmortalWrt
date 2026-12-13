@@ -32,10 +32,6 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-aurora luci-app-aurora-config"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-taskplan luci-i18n-taskplan-zh-cn"
 # Easytier
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES easytier luci-app-easytier luci-i18n-easytier-zh-cn"
-# Multiddns
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-multiddns"
-# sidebypass
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sidebypass"
 
 # 仓库内代理相关apk
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-nikki-zh-cn"
