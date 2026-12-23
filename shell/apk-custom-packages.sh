@@ -36,6 +36,8 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES easytier luci-app-easytier luci-i18n-easytier-
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore"
 # multiddns
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-multiddns"
+# sidebupass
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sidebypass"
 
 # 仓库内代理相关apk
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-nikki-zh-cn"
