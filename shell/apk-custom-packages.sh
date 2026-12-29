@@ -13,9 +13,9 @@
 # 极光主题和配置 by github eamonxg
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-aurora luci-app-aurora-config"
 # Carbon主题 by github mrjoechen
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-carbon"
+#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-carbon"
 # Vantage主题 by github anothaDev
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-vantage"
+#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-theme-vantage"
 # 分区扩容 by sirpdboy 
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-partexp luci-i18n-partexp-zh-cn"
 # 流量监控 by timsaya
