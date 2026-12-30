@@ -75,6 +75,13 @@ else
     echo "⚪️ 未选择 luci-app-openclash"
 fi
 
+APK=/home/build/immortalwrt/staging_dir/host/bin/apk
+cd /home/build/immortalwrt/packages
+for f in *.apk; do
+  $APK adbdump "$f" >/dev/null 2>&1 || echo "坏包: $f"
+done
+$APK mkndx --allow-untrusted --output /tmp/test.adb *.apk || echo "索引生成失败"
+cd /home/build/immortalwrt
 
 # 构建镜像
 echo "$(date '+%Y-%m-%d %H:%M:%S') - Building image with the following packages:"
