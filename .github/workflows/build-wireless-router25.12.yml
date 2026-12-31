@@ -570,6 +570,7 @@ jobs:
       - name: Enable apk untrusted install (25.x)
         run: |
           cp -r files-25/. files/
+          cp files-25/etc/uci-defaults/98-apk-untrusted.sh glinet/
           echo "✅ 已集成: 固件软件包页面允许安装未签名 apk"
       - name: Select default theme
         run: |
