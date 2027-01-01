@@ -90,6 +90,22 @@ fi
 echo "$(date '+%Y-%m-%d %H:%M:%S') - Building image with the following packages:"
 echo "$PACKAGES"
 
+echo "===== 开始检查 apk ====="
+APK="$(pwd)/staging_dir/host/bin/apk"
+ls -l "$APK"
+(
+  cd packages
+  for f in *.apk; do
+    if ! out=$("$APK" mkndx --allow-untrusted --output /tmp/one.adb "$f" 2>&1); then
+      echo "❌ 坏包: $f"
+      echo "$out"
+    fi
+  done
+  echo "----- 整体索引测试 -----"
+  "$APK" mkndx --allow-untrusted --output /tmp/all.adb *.apk 2>&1 | tail -30
+)
+echo "===== 检查结束 ====="
+
 make image PROFILE=$PROFILE PACKAGES="$PACKAGES" FILES="/home/build/immortalwrt/files" ROOTFS_PARTSIZE=$ROOTFS_PARTSIZE
 
 if [ $? -ne 0 ]; then
