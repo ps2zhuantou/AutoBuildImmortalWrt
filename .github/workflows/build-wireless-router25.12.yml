@@ -495,7 +495,7 @@ on:
       luci_theme:
         description: "选择刷机后默认显示的主题。Bootstrap 为系统内置保底(不额外装包)；其余三项会追加安装并设为默认"
         required: false
-        default: "Bootstrap（内置保底）"
+        default: "Carbon主题"
         type: choice
         options:
           - 'Bootstrap（内置保底）'
